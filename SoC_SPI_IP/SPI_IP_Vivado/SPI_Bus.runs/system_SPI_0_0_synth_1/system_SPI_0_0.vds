@@ -1,0 +1,337 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Mon Nov  9 13:08:05 2026
+# Process ID         : 13036
+# Current directory  : C:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.runs/system_SPI_0_0_synth_1
+# Command line       : vivado.exe -log system_SPI_0_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source system_SPI_0_0.tcl
+# Log file           : C:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.runs/system_SPI_0_0_synth_1/system_SPI_0_0.vds
+# Journal file       : C:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.runs/system_SPI_0_0_synth_1\vivado.jou
+# Running On         : LAPTOP-UC7OP26G
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26300
+# Processor Detail   : AMD Ryzen AI 9 HX 370 w/ Radeon 890M           
+# CPU Frequency      : 1996 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 24
+# Host memory        : 33412 MB
+# Swap memory        : 2147 MB
+# Total Virtual      : 35560 MB
+# Available Virtual  : 8385 MB
+#-----------------------------------------------------------
+source system_SPI_0_0.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/Devin/Desktop/School/SoC/ip_repo/SPI_1_0'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/Devin/Desktop/School/SoC/ip_repo/gpio_1_0'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/AMDDesignTools/2025.2/Vivado/data/ip'.
+Command: synth_design -top system_SPI_0_0 -part xc7z007sclg400-1 -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z007s'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z007s'
+INFO: [Device 21-403] Loading part xc7z007sclg400-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {17-179}  -suppress '. The existing rule will be replaced.
+INFO: [Synth 8-7075] Helper process launched with PID 9448
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 1296.496 ; gain = 540.062
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'system_SPI_0_0' [c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_SPI_0_0/synth/system_SPI_0_0.v:53]
+INFO: [Synth 8-6157] synthesizing module 'SPI' [c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ipshared/ac93/hdl/SPI.v:4]
+INFO: [Synth 8-6157] synthesizing module 'SPI_slave_lite_v1_0_S00_AXI' [c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ipshared/ac93/hdl/SPI_slave_lite_v1_0_S00_AXI.v:4]
+INFO: [Synth 8-6157] synthesizing module 'edge_detector' [c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ipshared/ac93/hdl/edge_detector.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'edge_detector' (0#1) [c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ipshared/ac93/hdl/edge_detector.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'fifo15x32' [c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ipshared/ac93/hdl/fifo15x32.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'fifo15x32' (0#1) [c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ipshared/ac93/hdl/fifo15x32.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'brd' [c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ipshared/ac93/hdl/brd.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'brd' (0#1) [c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ipshared/ac93/hdl/brd.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'ioserdese' [c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ipshared/ac93/src/transmitter.sv:3]
+INFO: [Synth 8-226] default block is never used [c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ipshared/ac93/src/transmitter.sv:56]
+INFO: [Synth 8-6155] done synthesizing module 'ioserdese' (0#1) [c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ipshared/ac93/src/transmitter.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'SPI_slave_lite_v1_0_S00_AXI' (0#1) [c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ipshared/ac93/hdl/SPI_slave_lite_v1_0_S00_AXI.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'SPI' (0#1) [c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ipshared/ac93/hdl/SPI.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'system_SPI_0_0' (0#1) [c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_SPI_0_0/synth/system_SPI_0_0.v:53]
+WARNING: [Synth 8-6014] Unused sequential element waddr_reg was removed.  [c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ipshared/ac93/hdl/SPI_slave_lite_v1_0_S00_AXI.v:166]
+WARNING: [Synth 8-6014] Unused sequential element data_reg was removed.  [c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ipshared/ac93/hdl/SPI_slave_lite_v1_0_S00_AXI.v:196]
+INFO: [Synth 8-7129] Port control[31] in module ioserdese is either unconnected or has no load
+INFO: [Synth 8-7129] Port control[30] in module ioserdese is either unconnected or has no load
+INFO: [Synth 8-7129] Port control[29] in module ioserdese is either unconnected or has no load
+INFO: [Synth 8-7129] Port control[28] in module ioserdese is either unconnected or has no load
+INFO: [Synth 8-7129] Port control[27] in module ioserdese is either unconnected or has no load
+INFO: [Synth 8-7129] Port control[26] in module ioserdese is either unconnected or has no load
+INFO: [Synth 8-7129] Port control[25] in module ioserdese is either unconnected or has no load
+INFO: [Synth 8-7129] Port control[24] in module ioserdese is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[1] in module SPI_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[0] in module SPI_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_AWPROT[2] in module SPI_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_AWPROT[1] in module SPI_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_AWPROT[0] in module SPI_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_ARPROT[2] in module SPI_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_ARPROT[1] in module SPI_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_ARPROT[0] in module SPI_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1425.555 ; gain = 669.121
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1425.555 ; gain = 669.121
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1425.555 ; gain = 669.121
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.008 . Memory (MB): peak = 1425.555 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1502.062 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.030 . Memory (MB): peak = 1502.094 ; gain = 0.031
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 1502.094 ; gain = 745.660
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z007sclg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 1502.094 ; gain = 745.660
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 1502.094 ; gain = 745.660
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'ioserdese'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                              000 |                             0000
+                    LOAD |                              001 |                             0001
+                 DRV_CLK |                              010 |                             0010
+                   CS_EN |                              011 |                             0011
+                      D0 |                              100 |                             0100
+                      D1 |                              101 |                             0101
+                  CS_DIS |                              110 |                             0110
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'ioserdese'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 1502.094 ; gain = 745.660
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input   32 Bit       Adders := 1     
+	   2 Input    5 Bit       Adders := 3     
+	   3 Input    5 Bit       Adders := 2     
+	   2 Input    4 Bit       Adders := 6     
+	   3 Input    4 Bit       Adders := 2     
++---Registers : 
+	               32 Bit    Registers := 5     
+	                5 Bit    Registers := 1     
+	                4 Bit    Registers := 6     
+	                2 Bit    Registers := 3     
+	                1 Bit    Registers := 23    
++---RAMs : 
+	              512 Bit	(16 X 32 bit)          RAMs := 2     
++---Muxes : 
+	   2 Input   32 Bit        Muxes := 8     
+	   7 Input   32 Bit        Muxes := 2     
+	   4 Input   32 Bit        Muxes := 3     
+	   2 Input    7 Bit        Muxes := 1     
+	   7 Input    5 Bit        Muxes := 1     
+	   7 Input    4 Bit        Muxes := 1     
+	   7 Input    3 Bit        Muxes := 1     
+	   2 Input    3 Bit        Muxes := 5     
+	   2 Input    1 Bit        Muxes := 13    
+	   4 Input    1 Bit        Muxes := 3     
+	   7 Input    1 Bit        Muxes := 13    
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 66 (col length:40)
+BRAMs: 100 (col length: RAMB18 40 RAMB36 20)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+INFO: [Synth 8-7129] Port s00_axi_awaddr[1] in module system_SPI_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s00_axi_awaddr[0] in module system_SPI_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s00_axi_awprot[2] in module system_SPI_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s00_axi_awprot[1] in module system_SPI_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s00_axi_awprot[0] in module system_SPI_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s00_axi_arprot[2] in module system_SPI_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s00_axi_arprot[1] in module system_SPI_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s00_axi_arprot[0] in module system_SPI_0_0 is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 1502.094 ; gain = 745.660
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Preliminary Mapping Report (see note below)
++---------------+--------------------------------------------------------+-----------+----------------------+-------------+
+|Module Name    | RTL Object                                             | Inference | Size (Depth x Width) | Primitives  | 
++---------------+--------------------------------------------------------+-----------+----------------------+-------------+
+|system_SPI_0_0 | inst/SPI_slave_lite_v1_0_S00_AXI_inst/fifo_RX/fifo_reg | Implied   | 16 x 32              | RAM32M x 6  | 
+|system_SPI_0_0 | inst/SPI_slave_lite_v1_0_S00_AXI_inst/fifo_TX/fifo_reg | Implied   | 16 x 32              | RAM32M x 6  | 
++---------------+--------------------------------------------------------+-----------+----------------------+-------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 1502.094 ; gain = 745.660
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Final Mapping Report
++---------------+--------------------------------------------------------+-----------+----------------------+-------------+
+|Module Name    | RTL Object                                             | Inference | Size (Depth x Width) | Primitives  | 
++---------------+--------------------------------------------------------+-----------+----------------------+-------------+
+|system_SPI_0_0 | inst/SPI_slave_lite_v1_0_S00_AXI_inst/fifo_RX/fifo_reg | Implied   | 16 x 32              | RAM32M x 6  | 
+|system_SPI_0_0 | inst/SPI_slave_lite_v1_0_S00_AXI_inst/fifo_TX/fifo_reg | Implied   | 16 x 32              | RAM32M x 6  | 
++---------------+--------------------------------------------------------+-----------+----------------------+-------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 1502.094 ; gain = 745.660
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 1705.113 ; gain = 948.680
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 1705.113 ; gain = 948.680
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 1705.113 ; gain = 948.680
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 1705.113 ; gain = 948.680
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 1705.113 ; gain = 948.680
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 1705.113 ; gain = 948.680
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |CARRY4   |    12|
+|2     |LUT1     |     7|
+|3     |LUT2     |    28|
+|4     |LUT3     |    42|
+|5     |LUT4     |    61|
+|6     |LUT5     |    64|
+|7     |LUT6     |   132|
+|8     |RAM32M   |    10|
+|9     |RAM32X1D |     4|
+|10    |FDRE     |   210|
+|11    |FDSE     |     5|
++------+---------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 1705.113 ; gain = 948.680
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:10 ; elapsed = 00:00:15 . Memory (MB): peak = 1705.113 ; gain = 872.141
+Synthesis Optimization Complete : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 1705.113 ; gain = 948.680
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.007 . Memory (MB): peak = 1718.125 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 26 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1820.488 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 14 instances were transformed.
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 10 instances
+  RAM32X1D => RAM32X1D (RAMD32(x2)): 4 instances
+
+Synth Design complete | Checksum: 4b0744a8
+INFO: [Common 17-83] Releasing license: Synthesis
+60 Infos, 3 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:19 ; elapsed = 00:00:20 . Memory (MB): peak = 1820.488 ; gain = 1267.934
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1820.488 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.runs/system_SPI_0_0_synth_1/system_SPI_0_0.dcp' has been generated.
+INFO: [Coretcl 2-1648] Added synthesis output to IP cache for IP system_SPI_0_0, cache-ID = 76aa89a01acb8a1f
+INFO: [Coretcl 2-1174] Renamed 11 cell refs.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1820.488 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.runs/system_SPI_0_0_synth_1/system_SPI_0_0.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file system_SPI_0_0_utilization_synth.rpt -pb system_SPI_0_0_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Mon Nov  9 13:08:32 2026...
