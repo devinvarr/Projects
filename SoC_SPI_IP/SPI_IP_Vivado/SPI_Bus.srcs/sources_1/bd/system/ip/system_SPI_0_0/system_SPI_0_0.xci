@@ -4,7 +4,7 @@
     "xci_name": "system_SPI_0_0",
     "cell_name": "SPI_0",
     "component_reference": "xilinx.com:user:SPI:1.0",
-    "ip_revision": "39",
+    "ip_revision": "40",
     "gen_directory": "../../../../../../SPI_Bus.gen/sources_1/bd/system/ip/system_SPI_0_0",
     "parameters": {
       "component_parameters": {
@@ -33,7 +33,7 @@
       },
       "runtime_parameters": {
         "IPCONTEXT": [ { "value": "IP_Integrator" } ],
-        "IPREVISION": [ { "value": "39" } ],
+        "IPREVISION": [ { "value": "40" } ],
         "MANAGED": [ { "value": "TRUE" } ],
         "OUTPUTDIR": [ { "value": "../../../../../../SPI_Bus.gen/sources_1/bd/system/ip/system_SPI_0_0" } ],
         "SELECTEDSIMMODEL": [ { "value": "" } ],
@@ -203,5 +203,5 @@
       }
     }
   },
-  "checksum": "77266b1e"
+  "checksum": "00df97b0"
 }

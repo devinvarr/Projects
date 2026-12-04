@@ -2,10 +2,10 @@
 -- Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 -- --------------------------------------------------------------------------------
 -- Tool Version: Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
--- Date        : Mon Nov  9 13:08:32 2026
+-- Date        : Fri Dec  4 17:35:17 2026
 -- Host        : LAPTOP-UC7OP26G running 64-bit major release  (build 9200)
 -- Command     : write_vhdl -force -mode synth_stub
---               c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_SPI_0_0/system_SPI_0_0_stub.vhdl
+--               c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_SPI_0_0/system_SPI_0_0_stub.vhdl
 -- Design      : system_SPI_0_0
 -- Purpose     : Stub declaration of top-level module interface
 -- Device      : xc7z007sclg400-1
@@ -49,7 +49,7 @@ entity system_SPI_0_0 is
   attribute CHECK_LICENSE_TYPE : string;
   attribute CHECK_LICENSE_TYPE of system_SPI_0_0 : entity is "system_SPI_0_0,SPI,{}";
   attribute CORE_GENERATION_INFO : string;
-  attribute CORE_GENERATION_INFO of system_SPI_0_0 : entity is "system_SPI_0_0,SPI,{x_ipProduct=Vivado 2025.2,x_ipVendor=xilinx.com,x_ipLibrary=user,x_ipName=SPI,x_ipVersion=1.0,x_ipCoreRevision=39,x_ipLanguage=VERILOG,x_ipSimLanguage=MIXED,C_S00_AXI_DATA_WIDTH=32,C_S00_AXI_ADDR_WIDTH=4}";
+  attribute CORE_GENERATION_INFO of system_SPI_0_0 : entity is "system_SPI_0_0,SPI,{x_ipProduct=Vivado 2025.2,x_ipVendor=xilinx.com,x_ipLibrary=user,x_ipName=SPI,x_ipVersion=1.0,x_ipCoreRevision=40,x_ipLanguage=VERILOG,x_ipSimLanguage=MIXED,C_S00_AXI_DATA_WIDTH=32,C_S00_AXI_ADDR_WIDTH=4}";
   attribute DowngradeIPIdentifiedWarnings : string;
   attribute DowngradeIPIdentifiedWarnings of system_SPI_0_0 : entity is "yes";
 end system_SPI_0_0;

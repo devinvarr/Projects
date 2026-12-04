@@ -26,4 +26,4 @@ set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==system_xlco
 # IP: bd/system/ip/system_SPI_0_0/system_SPI_0_0.xci
 set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==system_SPI_0_0 || ORIG_REF_NAME==system_SPI_0_0} -quiet] -quiet
 
-# XDC: c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/system_ooc.xdc
+# XDC: C:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/system_ooc.xdc

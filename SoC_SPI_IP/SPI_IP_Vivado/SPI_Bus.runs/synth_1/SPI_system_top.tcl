@@ -4,7 +4,7 @@
 
 set TIME_start [clock seconds] 
 namespace eval ::optrace {
-  variable script "C:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.runs/synth_1/SPI_system_top.tcl"
+  variable script "C:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.runs/synth_1/SPI_system_top.tcl"
   variable category "vivado_synth"
 }
 
@@ -66,8 +66,8 @@ set_param project.singleFileAddWarning.threshold 0
 set_param project.compositeFile.enableAutoGeneration 0
 set_param synth.vivado.isSynthRun true
 set_msg_config -source 4 -id {IP_Flow 19-2162} -severity warning -new_severity info
-set_property webtalk.parent_dir C:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.cache/wt [current_project]
-set_property parent.project_path C:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.xpr [current_project]
+set_property webtalk.parent_dir C:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.cache/wt [current_project]
+set_property parent.project_path C:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.xpr [current_project]
 set_property XPM_LIBRARIES {XPM_CDC XPM_FIFO XPM_MEMORY} [current_project]
 set_property default_lib xil_defaultlib [current_project]
 set_property target_language Verilog [current_project]
@@ -76,53 +76,53 @@ set_property ip_repo_paths {
   c:/Users/Devin/Desktop/School/SoC/ip_repo/gpio_1_0
 } [current_project]
 update_ip_catalog
-set_property ip_output_repo c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.cache/ip [current_project]
+set_property ip_output_repo c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.cache/ip [current_project]
 set_property ip_cache_permissions {read write} [current_project]
 OPTRACE "Creating in-memory project" END { }
 OPTRACE "Adding files" START { }
-read_verilog -library xil_defaultlib -sv C:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.srcs/sources_1/new/SPI_system_top.sv
-read_verilog -library xil_defaultlib C:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/hdl/system_wrapper.v
-add_files C:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.srcs/sources_1/bd/system/system.bd
-set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_processing_system7_0_0/system_processing_system7_0_0.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_proc_sys_reset_0_0/system_proc_sys_reset_0_0_board.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_proc_sys_reset_0_0/system_proc_sys_reset_0_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_1/bd_44e3_psr_aclk_0_board.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_2/bd_44e3_arinsw_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_3/bd_44e3_rinsw_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_4/bd_44e3_awinsw_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_5/bd_44e3_winsw_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_6/bd_44e3_binsw_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_7/bd_44e3_aroutsw_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_8/bd_44e3_routsw_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_9/bd_44e3_awoutsw_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_10/bd_44e3_woutsw_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_11/bd_44e3_boutsw_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_12/bd_44e3_arni_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_13/bd_44e3_rni_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_14/bd_44e3_awni_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_15/bd_44e3_wni_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_16/bd_44e3_bni_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_20/bd_44e3_s00a2s_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_21/bd_44e3_sarn_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_22/bd_44e3_srn_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_23/bd_44e3_sawn_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_24/bd_44e3_swn_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_25/bd_44e3_sbn_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_26/bd_44e3_m00s2a_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_27/bd_44e3_m00arn_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_28/bd_44e3_m00rn_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_29/bd_44e3_m00awn_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_30/bd_44e3_m00wn_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_31/bd_44e3_m00bn_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_33/bd_44e3_m01s2a_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_34/bd_44e3_m01arn_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_35/bd_44e3_m01rn_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_36/bd_44e3_m01awn_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_37/bd_44e3_m01wn_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_38/bd_44e3_m01bn_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_axi_smc_0/ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_axi_smc_0/smartconnect.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/system_ooc.xdc]
+read_verilog -library xil_defaultlib -sv C:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.srcs/sources_1/new/SPI_system_top.sv
+read_verilog -library xil_defaultlib C:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/hdl/system_wrapper.v
+add_files C:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.srcs/sources_1/bd/system/system.bd
+set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_processing_system7_0_0/system_processing_system7_0_0.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_proc_sys_reset_0_0/system_proc_sys_reset_0_0_board.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_proc_sys_reset_0_0/system_proc_sys_reset_0_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_1/bd_44e3_psr_aclk_0_board.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_2/bd_44e3_arinsw_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_3/bd_44e3_rinsw_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_4/bd_44e3_awinsw_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_5/bd_44e3_winsw_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_6/bd_44e3_binsw_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_7/bd_44e3_aroutsw_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_8/bd_44e3_routsw_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_9/bd_44e3_awoutsw_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_10/bd_44e3_woutsw_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_11/bd_44e3_boutsw_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_12/bd_44e3_arni_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_13/bd_44e3_rni_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_14/bd_44e3_awni_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_15/bd_44e3_wni_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_16/bd_44e3_bni_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_20/bd_44e3_s00a2s_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_21/bd_44e3_sarn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_22/bd_44e3_srn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_23/bd_44e3_sawn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_24/bd_44e3_swn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_25/bd_44e3_sbn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_26/bd_44e3_m00s2a_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_27/bd_44e3_m00arn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_28/bd_44e3_m00rn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_29/bd_44e3_m00awn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_30/bd_44e3_m00wn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_31/bd_44e3_m00bn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_33/bd_44e3_m01s2a_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_34/bd_44e3_m01arn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_35/bd_44e3_m01rn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_36/bd_44e3_m01awn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_37/bd_44e3_m01wn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_axi_smc_0/bd_0/ip/ip_38/bd_44e3_m01bn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_axi_smc_0/ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_axi_smc_0/smartconnect.xdc]
+set_property used_in_implementation false [get_files -all C:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/system_ooc.xdc]
 
 OPTRACE "Adding files" END { }
 # Mark all dcp files as not used in implementation to prevent them from being
@@ -133,17 +133,17 @@ OPTRACE "Adding files" END { }
 foreach dcp [get_files -quiet -all -filter file_type=="Design\ Checkpoint"] {
   set_property used_in_implementation false $dcp
 }
-read_xdc C:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.srcs/constrs_1/imports/GPIO_Example_Docs/blackboard.xdc
-set_property used_in_implementation false [get_files C:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.srcs/constrs_1/imports/GPIO_Example_Docs/blackboard.xdc]
+read_xdc C:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.srcs/constrs_1/imports/GPIO_Example_Docs/blackboard.xdc
+set_property used_in_implementation false [get_files C:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.srcs/constrs_1/imports/GPIO_Example_Docs/blackboard.xdc]
 
-read_xdc C:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.srcs/constrs_1/imports/GPIO_Example_Docs/pb_pullup.xdc
-set_property used_in_implementation false [get_files C:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.srcs/constrs_1/imports/GPIO_Example_Docs/pb_pullup.xdc]
+read_xdc C:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.srcs/constrs_1/imports/GPIO_Example_Docs/pb_pullup.xdc
+set_property used_in_implementation false [get_files C:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.srcs/constrs_1/imports/GPIO_Example_Docs/pb_pullup.xdc]
 
 read_xdc dont_touch.xdc
 set_property used_in_implementation false [get_files dont_touch.xdc]
 set_param ips.enableIPCacheLiteLoad 1
 
-read_checkpoint -auto_incremental -incremental C:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.srcs/utils_1/imports/synth_1/system_wrapper.dcp
+read_checkpoint -auto_incremental -incremental C:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.srcs/utils_1/imports/synth_1/system_wrapper.dcp
 close [open __synthesis_is_running__ w]
 
 OPTRACE "synth_design" START { }

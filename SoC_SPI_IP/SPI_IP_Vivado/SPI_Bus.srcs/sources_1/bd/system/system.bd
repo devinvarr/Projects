@@ -1398,7 +1398,7 @@
       },
       "SPI_0": {
         "vlnv": "xilinx.com:user:SPI:1.0",
-        "ip_revision": "39",
+        "ip_revision": "40",
         "xci_name": "system_SPI_0_0",
         "xci_path": "ip\\system_SPI_0_0\\system_SPI_0_0.xci",
         "inst_hier_path": "SPI_0",

@@ -1,75 +1,100 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<GenRun Id="impl_1" LaunchPart="xc7z007sclg400-1" LaunchTime="1794251330">
+<GenRun Id="impl_1" LaunchPart="xc7z007sclg400-1" LaunchTime="1796427510">
+  <File Type="PA-TCL" Name="SPI_system_top.tcl"/>
   <File Type="REPORTS-TCL" Name="SPI_system_top_reports.tcl"/>
-  <File Type="ROUTE-PWR-SUM" Name="SPI_system_top_power_summary_routed.pb"/>
-  <File Type="BITSTR-MMI" Name="SPI_system_top.mmi"/>
+  <File Type="INIT-TIMING" Name="SPI_system_top_timing_summary_init.rpt"/>
+  <File Type="OPT-DCP" Name="SPI_system_top_opt.dcp"/>
   <File Type="OPT-DRC" Name="SPI_system_top_drc_opted.rpt"/>
-  <File Type="BG-DRC" Name="SPI_system_top.drc"/>
-  <File Type="ROUTE-STATUS-PB" Name="SPI_system_top_route_status.pb"/>
-  <File Type="BG-BGN" Name="SPI_system_top.bgn"/>
+  <File Type="OPT-UTIL" Name="SPI_system_top_utilization_opted.rpt"/>
+  <File Type="OPT-UTIL-PB" Name="SPI_system_top_utilization_opted.pb"/>
+  <File Type="OPT-METHODOLOGY-DRC" Name="SPI_system_top_methodology_drc_opted.rpt"/>
+  <File Type="OPT-HWDEF" Name="SPI_system_top.hwdef"/>
+  <File Type="OPT-TIMING" Name="SPI_system_top_timing_summary_opted.rpt"/>
+  <File Type="OPT-RQA-PB" Name="SPI_system_top_rqa_opted.pb"/>
+  <File Type="PWROPT-DCP" Name="SPI_system_top_pwropt.dcp"/>
+  <File Type="PWROPT-DRC" Name="SPI_system_top_drc_pwropted.rpt"/>
+  <File Type="PWROPT-TIMING" Name="SPI_system_top_timing_summary_pwropted.rpt"/>
+  <File Type="PLACE-DCP" Name="SPI_system_top_placed.dcp"/>
+  <File Type="PLACE-IO" Name="SPI_system_top_io_placed.rpt"/>
+  <File Type="PLACE-CLK" Name="SPI_system_top_clock_utilization_placed.rpt"/>
   <File Type="PLACE-UTIL" Name="SPI_system_top_utilization_placed.rpt"/>
   <File Type="PLACE-UTIL-PB" Name="SPI_system_top_utilization_placed.pb"/>
-  <File Type="PLACE-IO" Name="SPI_system_top_io_placed.rpt"/>
-  <File Type="BG-BIN" Name="SPI_system_top.bin"/>
   <File Type="PLACE-CTRL" Name="SPI_system_top_control_sets_placed.rpt"/>
-  <File Type="ROUTE-PWR-RPX" Name="SPI_system_top_power_routed.rpx"/>
-  <File Type="BITSTR-MSK" Name="SPI_system_top.msk"/>
-  <File Type="BITSTR-RBT" Name="SPI_system_top.rbt"/>
-  <File Type="ROUTE-TIMINGSUMMARY" Name="SPI_system_top_timing_summary_routed.rpt"/>
-  <File Type="ROUTE-TIMING-RPX" Name="SPI_system_top_timing_summary_routed.rpx"/>
-  <File Type="ROUTE-STATUS" Name="SPI_system_top_route_status.rpt"/>
-  <File Type="PA-TCL" Name="SPI_system_top.tcl"/>
-  <File Type="ROUTE-PWR" Name="SPI_system_top_power_routed.rpt"/>
+  <File Type="PLACE-SIMILARITY" Name="SPI_system_top_incremental_reuse_placed.rpt"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="SPI_system_top_incremental_reuse_pre_placed.rpt"/>
+  <File Type="PLACE-TIMING" Name="SPI_system_top_timing_summary_placed.rpt"/>
+  <File Type="PLACE-RQA-PB" Name="SPI_system_top_rqa_placed.pb"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="SPI_system_top_postplace_pwropt.dcp"/>
+  <File Type="POSTPLACE-PWROPT-TIMING" Name="SPI_system_top_timing_summary_postplace_pwropted.rpt"/>
+  <File Type="PHYSOPT-DCP" Name="SPI_system_top_physopt.dcp"/>
+  <File Type="PHYSOPT-DRC" Name="SPI_system_top_drc_physopted.rpt"/>
+  <File Type="PHYSOPT-TIMING" Name="SPI_system_top_timing_summary_physopted.rpt"/>
+  <File Type="ROUTE-ERROR-DCP" Name="SPI_system_top_routed_error.dcp"/>
+  <File Type="ROUTE-DCP" Name="SPI_system_top_routed.dcp"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="SPI_system_top_routed_bb.dcp"/>
+  <File Type="ROUTE-UTIL" Name="SPI_system_top_utilization_routed.rpt"/>
+  <File Type="ROUTE-UTIL-PB" Name="SPI_system_top_utilization_routed.pb"/>
   <File Type="ROUTE-DRC" Name="SPI_system_top_drc_routed.rpt"/>
-  <File Type="ROUTE-DRC-RPX" Name="SPI_system_top_drc_routed.rpx"/>
   <File Type="ROUTE-DRC-PB" Name="SPI_system_top_drc_routed.pb"/>
-  <File Type="BITSTR-SYSDEF" Name="SPI_system_top.sysdef"/>
+  <File Type="ROUTE-DRC-RPX" Name="SPI_system_top_drc_routed.rpx"/>
   <File Type="ROUTE-METHODOLOGY-DRC" Name="SPI_system_top_methodology_drc_routed.rpt"/>
   <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="SPI_system_top_methodology_drc_routed.rpx"/>
-  <File Type="BITSTR-LTX" Name="debug_nets.ltx"/>
-  <File Type="BITSTR-LTX" Name="SPI_system_top.ltx"/>
   <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="SPI_system_top_methodology_drc_routed.pb"/>
+  <File Type="ROUTE-PWR" Name="SPI_system_top_power_routed.rpt"/>
+  <File Type="ROUTE-PWR-SUM" Name="SPI_system_top_power_summary_routed.pb"/>
+  <File Type="ROUTE-PWR-RPX" Name="SPI_system_top_power_routed.rpx"/>
+  <File Type="ROUTE-STATUS" Name="SPI_system_top_route_status.rpt"/>
+  <File Type="ROUTE-STATUS-PB" Name="SPI_system_top_route_status.pb"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="SPI_system_top_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-TIMING-PB" Name="SPI_system_top_timing_summary_routed.pb"/>
+  <File Type="ROUTE-TIMING-RPX" Name="SPI_system_top_timing_summary_routed.rpx"/>
   <File Type="ROUTE-SIMILARITY" Name="SPI_system_top_incremental_reuse_routed.rpt"/>
-  <File Type="RDI-RDI" Name="SPI_system_top.vdi"/>
   <File Type="ROUTE-CLK" Name="SPI_system_top_clock_utilization_routed.rpt"/>
   <File Type="ROUTE-BUS-SKEW" Name="SPI_system_top_bus_skew_routed.rpt"/>
-  <File Type="ROUTE-BUS-SKEW-RPX" Name="SPI_system_top_bus_skew_routed.rpx"/>
   <File Type="ROUTE-BUS-SKEW-PB" Name="SPI_system_top_bus_skew_routed.pb"/>
-  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="SPI_system_top_timing_summary_postroute_physopted.rpt"/>
-  <File Type="POSTROUTE-PHYSOPT-TIMING-RPX" Name="SPI_system_top_timing_summary_postroute_physopted.rpx"/>
-  <File Type="POSTROUTE-PHYSOPT-TIMING-PB" Name="SPI_system_top_timing_summary_postroute_physopted.pb"/>
-  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW" Name="SPI_system_top_bus_skew_postroute_physopted.rpt"/>
-  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-RPX" Name="SPI_system_top_bus_skew_postroute_physopted.rpx"/>
-  <File Type="BG-BIT" Name="SPI_system_top.bit"/>
-  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-PB" Name="SPI_system_top_bus_skew_postroute_physopted.pb"/>
-  <File Type="BITSTR-NKY" Name="SPI_system_top.nky"/>
-  <File Type="BITSTR-BMM" Name="SPI_system_top_bd.bmm"/>
-  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
-  <File Type="OPT-HWDEF" Name="SPI_system_top.hwdef"/>
-  <File Type="PLACE-PRE-SIMILARITY" Name="SPI_system_top_incremental_reuse_pre_placed.rpt"/>
-  <File Type="ROUTE-DCP" Name="SPI_system_top_routed.dcp"/>
-  <File Type="ROUTE-ERROR-DCP" Name="SPI_system_top_routed_error.dcp"/>
-  <File Type="ROUTE-BLACKBOX-DCP" Name="SPI_system_top_routed_bb.dcp"/>
-  <File Type="ROUTE-TIMING-PB" Name="SPI_system_top_timing_summary_routed.pb"/>
-  <File Type="OPT-DCP" Name="SPI_system_top_opt.dcp"/>
-  <File Type="PLACE-DCP" Name="SPI_system_top_placed.dcp"/>
-  <File Type="PWROPT-DCP" Name="SPI_system_top_pwropt.dcp"/>
-  <File Type="POSTPLACE-PWROPT-DCP" Name="SPI_system_top_postplace_pwropt.dcp"/>
-  <File Type="PHYSOPT-DCP" Name="SPI_system_top_physopt.dcp"/>
+  <File Type="ROUTE-BUS-SKEW-RPX" Name="SPI_system_top_bus_skew_routed.rpx"/>
+  <File Type="ROUTE-RQS-PB" Name="SPI_system_top_rqs_routed.pb"/>
   <File Type="POSTROUTE-PHYSOPT-DCP" Name="SPI_system_top_postroute_physopt.dcp"/>
   <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="SPI_system_top_postroute_physopt_bb.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="SPI_system_top_timing_summary_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-PB" Name="SPI_system_top_timing_summary_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-RPX" Name="SPI_system_top_timing_summary_postroute_physopted.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW" Name="SPI_system_top_bus_skew_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-PB" Name="SPI_system_top_bus_skew_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-RPX" Name="SPI_system_top_bus_skew_postroute_physopted.rpx"/>
+  <File Type="NOC_TRAFFIC_SPEC_FILE" Name="SPI_system_top.nts"/>
+  <File Type="NOC_SOLUTION_FILE" Name="SPI_system_top.ncr"/>
+  <File Type="BG-BIT" Name="SPI_system_top.bit"/>
+  <File Type="BG-BIN" Name="SPI_system_top.bin"/>
+  <File Type="BITSTR-MSK" Name="SPI_system_top.msk"/>
+  <File Type="BITSTR-RBT" Name="SPI_system_top.rbt"/>
+  <File Type="BITSTR-NKY" Name="SPI_system_top.nky"/>
+  <File Type="BITSTR-BMM" Name="SPI_system_top_bd.bmm"/>
+  <File Type="BITSTR-MMI" Name="SPI_system_top.mmi"/>
   <File Type="PDI-FILE" Name="SPI_system_top.pdi"/>
   <File Type="BOOT-PDI-FILE" Name="SPI_system_top_boot.pdi"/>
   <File Type="PL-PDI-FILE" Name="SPI_system_top_pld.pdi"/>
   <File Type="RCFI_FILE" Name="SPI_system_top.rcfi"/>
   <File Type="CFI_FILE" Name="SPI_system_top.cfi"/>
   <File Type="RNPI_FILE" Name="SPI_system_top.rnpi"/>
+  <File Type="RCDO-FILE" Name="SPI_system_top.rcdo"/>
+  <File Type="MARKER-RNPI-FILE" Name="SPI_system_top_markers.rnpi"/>
+  <File Type="MARKER-RCDO-FILE" Name="SPI_system_top_markers.rcdo"/>
+  <File Type="BOOT_RNPI_FILE" Name="SPI_system_top_boot.rnpi"/>
+  <File Type="BOOT_MARKER_RNPI_FILE" Name="SPI_system_top_boot_markers.rnpi"/>
+  <File Type="PL_RNPI_FILE" Name="SPI_system_top_pld.rnpi"/>
+  <File Type="PL_MARKER_RNPI_FILE" Name="SPI_system_top_pld_markers.rnpi"/>
+  <File Type="PL_MASK_RNPI_FILE" Name="SPI_system_top_pld_mask.rnpi"/>
+  <File Type="PL_SHUTDOWN_RNPI_FILE" Name="SPI_system_top_pld_shutdown.rnpi"/>
+  <File Type="PL_UNMASK_RNPI_FILE" Name="SPI_system_top_pld_unmask.rnpi"/>
+  <File Type="PL-RCDO-FILE" Name="SPI_system_top_pld.rcdo"/>
+  <File Type="PL-CLEAR-RCDO-FILE" Name="SPI_system_top_pld_clear.rcdo"/>
+  <File Type="PL_MARKER_RCDO_FILE" Name="SPI_system_top_pld_markers.rcdo"/>
+  <File Type="PL_MASK_RCDO_FILE" Name="SPI_system_top_pld_mask.rcdo"/>
+  <File Type="PL_UNMASK_MARKER_RCDO_FILE" Name="SPI_system_top_pld_unmask_markers.rcdo"/>
+  <File Type="PL_UNMASK_RCDO_FILE" Name="SPI_system_top_pld_unmask.rcdo"/>
   <File Type="NPI_FILE" Name="SPI_system_top.npi"/>
   <File Type="RBD_FILE" Name="SPI_system_top.rbd"/>
-  <File Type="ROUTE-RQS" Name="SPI_system_top_routed.rqs"/>
-  <File Type="POSTROUTE-PHYSOPT-RQS" Name="SPI_system_top_postroute_physopted.rqs"/>
-  <File Type="ROUTE-RQS-RPT" Name="route_report_qor_suggestions_0.rpt"/>
-  <File Type="POSTROUTE-PHYSOPT-RQS-RPT" Name="postroute_physopt_report_qor_suggestions_0.rpt"/>
   <File Type="MMI-FILE" Name="SPI_system_top.mmi"/>
   <File Type="BIF-FILE" Name="SPI_system_top.bif"/>
   <File Type="BOOT-BIF-FILE" Name="SPI_system_top_boot.bif"/>
@@ -77,24 +102,17 @@
   <File Type="LTX-FILE" Name="SPI_system_top.ltx"/>
   <File Type="BOOT-LTX-FILE" Name="SPI_system_top_boot.ltx"/>
   <File Type="PL-LTX-FILE" Name="SPI_system_top_pld.ltx"/>
-  <File Type="RCDO-FILE" Name="SPI_system_top.rcdo"/>
-  <File Type="MARKER-RCDO-FILE" Name="SPI_system_top_markers.rcdo"/>
-  <File Type="PL-RCDO-FILE" Name="SPI_system_top_pld.rcdo"/>
-  <File Type="MARKER-RNPI-FILE" Name="SPI_system_top_markers.rnpi"/>
-  <File Type="BOOT_RNPI_FILE" Name="SPI_system_top_boot.rnpi"/>
-  <File Type="PL_RNPI_FILE" Name="SPI_system_top_pld.rnpi"/>
-  <File Type="BOOT_MARKER_RNPI_FILE" Name="SPI_system_top_boot_markers.rnpi"/>
-  <File Type="PL_MARKER_RNPI_FILE" Name="SPI_system_top_pld_markers.rnpi"/>
-  <File Type="PL_MASK_RNPI_FILE" Name="SPI_system_top_pld_mask.rnpi"/>
-  <File Type="PL_SHUTDOWN_RNPI_FILE" Name="SPI_system_top_pld_shutdown.rnpi"/>
-  <File Type="PL_UNMASK_RNPI_FILE" Name="SPI_system_top_pld_unmask.rnpi"/>
-  <File Type="PL-CLEAR-RCDO-FILE" Name="SPI_system_top_pld_clear.rcdo"/>
-  <File Type="PL_MARKER_RCDO_FILE" Name="SPI_system_top_pld_markers.rcdo"/>
-  <File Type="PL_MASK_RCDO_FILE" Name="SPI_system_top_pld_mask.rcdo"/>
-  <File Type="PL_UNMASK_MARKER_RCDO_FILE" Name="SPI_system_top_pld_unmask_markers.rcdo"/>
-  <File Type="PL_UNMASK_RCDO_FILE" Name="SPI_system_top_pld_unmask.rcdo"/>
-  <File Type="NOC_TRAFFIC_SPEC_FILE" Name="SPI_system_top.nts"/>
-  <File Type="NOC_SOLUTION_FILE" Name="SPI_system_top.ncr"/>
+  <File Type="BITSTR-LTX" Name="debug_nets.ltx"/>
+  <File Type="BITSTR-LTX" Name="SPI_system_top.ltx"/>
+  <File Type="BITSTR-SYSDEF" Name="SPI_system_top.sysdef"/>
+  <File Type="BG-BGN" Name="SPI_system_top.bgn"/>
+  <File Type="BG-DRC" Name="SPI_system_top.drc"/>
+  <File Type="RDI-RDI" Name="SPI_system_top.vdi"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <File Type="ROUTE-RQS" Name="SPI_system_top_routed.rqs"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS" Name="SPI_system_top_postroute_physopted.rqs"/>
+  <File Type="ROUTE-RQS-RPT" Name="route_report_qor_suggestions_0.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS-RPT" Name="postroute_physopt_report_qor_suggestions_0.rpt"/>
   <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
     <Filter Type="Srcs"/>
     <File Path="$PSRCDIR/sources_1/bd/system/system.bd">
@@ -171,8 +189,8 @@
     <Step Id="route_design"/>
     <Step Id="post_route_phys_opt_design"/>
     <Step Id="write_bitstream"/>
-    <Step Id="write_device_image"/>
   </Strategy>
-  <BlockFileSet Type="BlockSrcs" Name="system_processing_system7_0_0"/>
   <BlockFileSet Type="BlockSrcs" Name="system_SPI_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="system_processing_system7_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="system_axi_smc_0"/>
 </GenRun>

@@ -3,12 +3,12 @@
 # SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
 # IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
 # SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
-# Start of session at: Mon Nov  9 13:08:51 2026
-# Process ID         : 14952
-# Current directory  : C:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.runs/synth_1
+# Start of session at: Fri Dec  4 17:38:31 2026
+# Process ID         : 27276
+# Current directory  : C:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.runs/synth_1
 # Command line       : vivado.exe -log SPI_system_top.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source SPI_system_top.tcl
-# Log file           : C:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.runs/synth_1/SPI_system_top.vds
-# Journal file       : C:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.runs/synth_1\vivado.jou
+# Log file           : C:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.runs/synth_1/SPI_system_top.vds
+# Journal file       : C:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.runs/synth_1\vivado.jou
 # Running On         : LAPTOP-UC7OP26G
 # Platform           : Windows Server 2016 or Windows 10
 # Operating System   : 26300
@@ -19,20 +19,20 @@
 # Host memory        : 33412 MB
 # Swap memory        : 2147 MB
 # Total Virtual      : 35560 MB
-# Available Virtual  : 8442 MB
+# Available Virtual  : 16135 MB
 #-----------------------------------------------------------
 source SPI_system_top.tcl -notrace
 INFO: [IP_Flow 19-234] Refreshing IP repositories
 INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/Devin/Desktop/School/SoC/ip_repo/SPI_1_0'.
 INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/Devin/Desktop/School/SoC/ip_repo/gpio_1_0'.
 INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/AMDDesignTools/2025.2/Vivado/data/ip'.
-INFO: [Project 1-5698] Found the below utility IPs instantiated in block design C:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.srcs/sources_1/bd/system/system.bd which have equivalent inline hdl with improved performance and reduced diskspace.
+INFO: [Project 1-5698] Found the below utility IPs instantiated in block design C:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.srcs/sources_1/bd/system/system.bd which have equivalent inline hdl with improved performance and reduced diskspace.
 It is recommended to migrate these utility IPs to inline hdl  using the command upgrade_project -migrate_to_inline_hdl.  The utility IPs may be deprecated in future releases.
 More information on inline hdl is available in UG994.
 Utility IP Component Instances:
  system_xlconcat_0_0
-Command: read_checkpoint -auto_incremental -incremental C:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.srcs/utils_1/imports/synth_1/system_wrapper.dcp
-INFO: [Vivado 12-5825] Read reference checkpoint from C:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.srcs/utils_1/imports/synth_1/system_wrapper.dcp for incremental synthesis
+Command: read_checkpoint -auto_incremental -incremental C:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.srcs/utils_1/imports/synth_1/system_wrapper.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from C:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.srcs/utils_1/imports/synth_1/system_wrapper.dcp for incremental synthesis
 INFO: [Vivado 12-7989] Please ensure there are no constraint changes
 Command: synth_design -top SPI_system_top -part xc7z007sclg400-1
 Starting synth_design
@@ -44,41 +44,41 @@ INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental
 INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
 INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
 WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {17-179}  -suppress '. The existing rule will be replaced.
-INFO: [Synth 8-7075] Helper process launched with PID 37664
+INFO: [Synth 8-7075] Helper process launched with PID 41828
 ---------------------------------------------------------------------------------
-Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 1335.512 ; gain = 543.879
+Starting RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 1334.715 ; gain = 542.578
 ---------------------------------------------------------------------------------
-INFO: [Synth 8-6157] synthesizing module 'SPI_system_top' [C:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.srcs/sources_1/new/SPI_system_top.sv:23]
-INFO: [Synth 8-6157] synthesizing module 'system_wrapper' [C:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/hdl/system_wrapper.v:13]
-INFO: [Synth 8-6157] synthesizing module 'system' [c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/synth/system.v:13]
-INFO: [Synth 8-6157] synthesizing module 'system_SPI_0_0' [C:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.runs/synth_1/.Xil/Vivado-14952-LAPTOP-UC7OP26G/realtime/system_SPI_0_0_stub.v:6]
-INFO: [Synth 8-6155] done synthesizing module 'system_SPI_0_0' (0#1) [C:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.runs/synth_1/.Xil/Vivado-14952-LAPTOP-UC7OP26G/realtime/system_SPI_0_0_stub.v:6]
-INFO: [Synth 8-6157] synthesizing module 'system_axi_smc_0' [C:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.runs/synth_1/.Xil/Vivado-14952-LAPTOP-UC7OP26G/realtime/system_axi_smc_0_stub.v:6]
-INFO: [Synth 8-6155] done synthesizing module 'system_axi_smc_0' (0#1) [C:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.runs/synth_1/.Xil/Vivado-14952-LAPTOP-UC7OP26G/realtime/system_axi_smc_0_stub.v:6]
-INFO: [Synth 8-6157] synthesizing module 'system_gpio_0_0' [C:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.runs/synth_1/.Xil/Vivado-14952-LAPTOP-UC7OP26G/realtime/system_gpio_0_0_stub.v:6]
-INFO: [Synth 8-6155] done synthesizing module 'system_gpio_0_0' (0#1) [C:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.runs/synth_1/.Xil/Vivado-14952-LAPTOP-UC7OP26G/realtime/system_gpio_0_0_stub.v:6]
-INFO: [Synth 8-6157] synthesizing module 'system_proc_sys_reset_0_0' [C:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.runs/synth_1/.Xil/Vivado-14952-LAPTOP-UC7OP26G/realtime/system_proc_sys_reset_0_0_stub.v:6]
-INFO: [Synth 8-6155] done synthesizing module 'system_proc_sys_reset_0_0' (0#1) [C:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.runs/synth_1/.Xil/Vivado-14952-LAPTOP-UC7OP26G/realtime/system_proc_sys_reset_0_0_stub.v:6]
-WARNING: [Synth 8-7071] port 'mb_reset' of module 'system_proc_sys_reset_0_0' is unconnected for instance 'proc_sys_reset_0' [c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/synth/system.v:331]
-WARNING: [Synth 8-7071] port 'bus_struct_reset' of module 'system_proc_sys_reset_0_0' is unconnected for instance 'proc_sys_reset_0' [c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/synth/system.v:331]
-WARNING: [Synth 8-7071] port 'peripheral_reset' of module 'system_proc_sys_reset_0_0' is unconnected for instance 'proc_sys_reset_0' [c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/synth/system.v:331]
-WARNING: [Synth 8-7071] port 'interconnect_aresetn' of module 'system_proc_sys_reset_0_0' is unconnected for instance 'proc_sys_reset_0' [c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/synth/system.v:331]
-WARNING: [Synth 8-7023] instance 'proc_sys_reset_0' of module 'system_proc_sys_reset_0_0' has 10 connections declared, but only 6 given [c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/synth/system.v:331]
-INFO: [Synth 8-6157] synthesizing module 'system_processing_system7_0_0' [C:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.runs/synth_1/.Xil/Vivado-14952-LAPTOP-UC7OP26G/realtime/system_processing_system7_0_0_stub.v:6]
-INFO: [Synth 8-6155] done synthesizing module 'system_processing_system7_0_0' (0#1) [C:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.runs/synth_1/.Xil/Vivado-14952-LAPTOP-UC7OP26G/realtime/system_processing_system7_0_0_stub.v:6]
-WARNING: [Synth 8-7071] port 'USB0_PORT_INDCTL' of module 'system_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/synth/system.v:338]
-WARNING: [Synth 8-7071] port 'USB0_VBUS_PWRSELECT' of module 'system_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/synth/system.v:338]
-WARNING: [Synth 8-7071] port 'FCLK_CLK1' of module 'system_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/synth/system.v:338]
-WARNING: [Synth 8-7023] instance 'processing_system7_0' of module 'system_processing_system7_0_0' has 67 connections declared, but only 64 given [c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/synth/system.v:338]
-INFO: [Synth 8-6157] synthesizing module 'system_xlconcat_0_0' [c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_xlconcat_0_0/synth/system_xlconcat_0_0.v:53]
-INFO: [Synth 8-6157] synthesizing module 'xlconcat_v2_1_7_xlconcat' [c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ipshared/9c1a/hdl/xlconcat_v2_1_vl_rfs.v:59]
-INFO: [Synth 8-6155] done synthesizing module 'xlconcat_v2_1_7_xlconcat' (0#1) [c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ipshared/9c1a/hdl/xlconcat_v2_1_vl_rfs.v:59]
-INFO: [Synth 8-6155] done synthesizing module 'system_xlconcat_0_0' (0#1) [c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_xlconcat_0_0/synth/system_xlconcat_0_0.v:53]
-INFO: [Synth 8-6155] done synthesizing module 'system' (0#1) [c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/synth/system.v:13]
-INFO: [Synth 8-6155] done synthesizing module 'system_wrapper' (0#1) [C:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/hdl/system_wrapper.v:13]
-INFO: [Synth 8-6155] done synthesizing module 'SPI_system_top' (0#1) [C:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.srcs/sources_1/new/SPI_system_top.sv:23]
-WARNING: [Synth 8-3936] Found unconnected internal register 'switch_reg' and it is trimmed from '12' to '2' bits. [C:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.srcs/sources_1/new/SPI_system_top.sv:117]
-WARNING: [Synth 8-3936] Found unconnected internal register 'pre_switch_reg' and it is trimmed from '12' to '2' bits. [C:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.srcs/sources_1/new/SPI_system_top.sv:116]
+INFO: [Synth 8-6157] synthesizing module 'SPI_system_top' [C:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.srcs/sources_1/new/SPI_system_top.sv:23]
+INFO: [Synth 8-6157] synthesizing module 'system_wrapper' [C:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/hdl/system_wrapper.v:13]
+INFO: [Synth 8-6157] synthesizing module 'system' [c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/synth/system.v:13]
+INFO: [Synth 8-6157] synthesizing module 'system_SPI_0_0' [C:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.runs/synth_1/.Xil/Vivado-27276-LAPTOP-UC7OP26G/realtime/system_SPI_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'system_SPI_0_0' (0#1) [C:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.runs/synth_1/.Xil/Vivado-27276-LAPTOP-UC7OP26G/realtime/system_SPI_0_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'system_axi_smc_0' [C:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.runs/synth_1/.Xil/Vivado-27276-LAPTOP-UC7OP26G/realtime/system_axi_smc_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'system_axi_smc_0' (0#1) [C:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.runs/synth_1/.Xil/Vivado-27276-LAPTOP-UC7OP26G/realtime/system_axi_smc_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'system_gpio_0_0' [C:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.runs/synth_1/.Xil/Vivado-27276-LAPTOP-UC7OP26G/realtime/system_gpio_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'system_gpio_0_0' (0#1) [C:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.runs/synth_1/.Xil/Vivado-27276-LAPTOP-UC7OP26G/realtime/system_gpio_0_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'system_proc_sys_reset_0_0' [C:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.runs/synth_1/.Xil/Vivado-27276-LAPTOP-UC7OP26G/realtime/system_proc_sys_reset_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'system_proc_sys_reset_0_0' (0#1) [C:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.runs/synth_1/.Xil/Vivado-27276-LAPTOP-UC7OP26G/realtime/system_proc_sys_reset_0_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'mb_reset' of module 'system_proc_sys_reset_0_0' is unconnected for instance 'proc_sys_reset_0' [c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/synth/system.v:331]
+WARNING: [Synth 8-7071] port 'bus_struct_reset' of module 'system_proc_sys_reset_0_0' is unconnected for instance 'proc_sys_reset_0' [c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/synth/system.v:331]
+WARNING: [Synth 8-7071] port 'peripheral_reset' of module 'system_proc_sys_reset_0_0' is unconnected for instance 'proc_sys_reset_0' [c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/synth/system.v:331]
+WARNING: [Synth 8-7071] port 'interconnect_aresetn' of module 'system_proc_sys_reset_0_0' is unconnected for instance 'proc_sys_reset_0' [c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/synth/system.v:331]
+WARNING: [Synth 8-7023] instance 'proc_sys_reset_0' of module 'system_proc_sys_reset_0_0' has 10 connections declared, but only 6 given [c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/synth/system.v:331]
+INFO: [Synth 8-6157] synthesizing module 'system_processing_system7_0_0' [C:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.runs/synth_1/.Xil/Vivado-27276-LAPTOP-UC7OP26G/realtime/system_processing_system7_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'system_processing_system7_0_0' (0#1) [C:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.runs/synth_1/.Xil/Vivado-27276-LAPTOP-UC7OP26G/realtime/system_processing_system7_0_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'USB0_PORT_INDCTL' of module 'system_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/synth/system.v:338]
+WARNING: [Synth 8-7071] port 'USB0_VBUS_PWRSELECT' of module 'system_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/synth/system.v:338]
+WARNING: [Synth 8-7071] port 'FCLK_CLK1' of module 'system_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/synth/system.v:338]
+WARNING: [Synth 8-7023] instance 'processing_system7_0' of module 'system_processing_system7_0_0' has 67 connections declared, but only 64 given [c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/synth/system.v:338]
+INFO: [Synth 8-6157] synthesizing module 'system_xlconcat_0_0' [c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_xlconcat_0_0/synth/system_xlconcat_0_0.v:53]
+INFO: [Synth 8-6157] synthesizing module 'xlconcat_v2_1_7_xlconcat' [c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ipshared/9c1a/hdl/xlconcat_v2_1_vl_rfs.v:59]
+INFO: [Synth 8-6155] done synthesizing module 'xlconcat_v2_1_7_xlconcat' (0#1) [c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ipshared/9c1a/hdl/xlconcat_v2_1_vl_rfs.v:59]
+INFO: [Synth 8-6155] done synthesizing module 'system_xlconcat_0_0' (0#1) [c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_xlconcat_0_0/synth/system_xlconcat_0_0.v:53]
+INFO: [Synth 8-6155] done synthesizing module 'system' (0#1) [c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/synth/system.v:13]
+INFO: [Synth 8-6155] done synthesizing module 'system_wrapper' (0#1) [C:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/hdl/system_wrapper.v:13]
+INFO: [Synth 8-6155] done synthesizing module 'SPI_system_top' (0#1) [C:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.srcs/sources_1/new/SPI_system_top.sv:23]
+WARNING: [Synth 8-3936] Found unconnected internal register 'switch_reg' and it is trimmed from '12' to '2' bits. [C:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.srcs/sources_1/new/SPI_system_top.sv:117]
+WARNING: [Synth 8-3936] Found unconnected internal register 'pre_switch_reg' and it is trimmed from '12' to '2' bits. [C:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.srcs/sources_1/new/SPI_system_top.sv:116]
 WARNING: [Synth 8-3917] design SPI_system_top has port RGB0[2] driven by constant 0
 WARNING: [Synth 8-3917] design SPI_system_top has port RGB0[0] driven by constant 0
 WARNING: [Synth 8-3917] design SPI_system_top has port RGB1[2] driven by constant 0
@@ -209,67 +209,67 @@ WARNING: [Synth 8-7129] Port In101[0] in module xlconcat_v2_1_7_xlconcat is eith
 WARNING: [Synth 8-7129] Port In102[0] in module xlconcat_v2_1_7_xlconcat is either unconnected or has no load
 INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
 ---------------------------------------------------------------------------------
-Finished RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1462.797 ; gain = 671.164
+Finished RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1463.738 ; gain = 671.602
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1462.797 ; gain = 671.164
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1463.738 ; gain = 671.602
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1462.797 ; gain = 671.164
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1463.738 ; gain = 671.602
 ---------------------------------------------------------------------------------
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.007 . Memory (MB): peak = 1462.797 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.007 . Memory (MB): peak = 1463.738 ; gain = 0.000
 INFO: [Project 1-570] Preparing netlist for logic optimization
 
 Processing XDC Constraints
 Initializing timing engine
-Parsing XDC File [c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_processing_system7_0_0/system_processing_system7_0_0/system_processing_system7_0_0_in_context.xdc] for cell 'system/system_i/processing_system7_0'
-Finished Parsing XDC File [c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_processing_system7_0_0/system_processing_system7_0_0/system_processing_system7_0_0_in_context.xdc] for cell 'system/system_i/processing_system7_0'
-Parsing XDC File [c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_proc_sys_reset_0_0/system_proc_sys_reset_0_0/system_proc_sys_reset_0_0_in_context.xdc] for cell 'system/system_i/proc_sys_reset_0'
-Finished Parsing XDC File [c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_proc_sys_reset_0_0/system_proc_sys_reset_0_0/system_proc_sys_reset_0_0_in_context.xdc] for cell 'system/system_i/proc_sys_reset_0'
-Parsing XDC File [c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_gpio_0_0/system_gpio_0_0/system_gpio_0_0_in_context.xdc] for cell 'system/system_i/gpio_0'
-Finished Parsing XDC File [c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_gpio_0_0/system_gpio_0_0/system_gpio_0_0_in_context.xdc] for cell 'system/system_i/gpio_0'
-Parsing XDC File [c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_axi_smc_0/system_axi_smc_0/system_axi_smc_0_in_context.xdc] for cell 'system/system_i/axi_smc'
-Finished Parsing XDC File [c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_axi_smc_0/system_axi_smc_0/system_axi_smc_0_in_context.xdc] for cell 'system/system_i/axi_smc'
-Parsing XDC File [c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_SPI_0_0/system_SPI_0_0/system_SPI_0_0_in_context.xdc] for cell 'system/system_i/SPI_0'
-Finished Parsing XDC File [c:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.gen/sources_1/bd/system/ip/system_SPI_0_0/system_SPI_0_0/system_SPI_0_0_in_context.xdc] for cell 'system/system_i/SPI_0'
-Parsing XDC File [C:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.srcs/constrs_1/imports/GPIO_Example_Docs/blackboard.xdc]
-Finished Parsing XDC File [C:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.srcs/constrs_1/imports/GPIO_Example_Docs/blackboard.xdc]
-INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.srcs/constrs_1/imports/GPIO_Example_Docs/blackboard.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/SPI_system_top_propImpl.xdc].
+Parsing XDC File [c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_processing_system7_0_0/system_processing_system7_0_0/system_processing_system7_0_0_in_context.xdc] for cell 'system/system_i/processing_system7_0'
+Finished Parsing XDC File [c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_processing_system7_0_0/system_processing_system7_0_0/system_processing_system7_0_0_in_context.xdc] for cell 'system/system_i/processing_system7_0'
+Parsing XDC File [c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_proc_sys_reset_0_0/system_proc_sys_reset_0_0/system_proc_sys_reset_0_0_in_context.xdc] for cell 'system/system_i/proc_sys_reset_0'
+Finished Parsing XDC File [c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_proc_sys_reset_0_0/system_proc_sys_reset_0_0/system_proc_sys_reset_0_0_in_context.xdc] for cell 'system/system_i/proc_sys_reset_0'
+Parsing XDC File [c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_gpio_0_0/system_gpio_0_0/system_gpio_0_0_in_context.xdc] for cell 'system/system_i/gpio_0'
+Finished Parsing XDC File [c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_gpio_0_0/system_gpio_0_0/system_gpio_0_0_in_context.xdc] for cell 'system/system_i/gpio_0'
+Parsing XDC File [c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_axi_smc_0/system_axi_smc_0/system_axi_smc_0_in_context.xdc] for cell 'system/system_i/axi_smc'
+Finished Parsing XDC File [c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_axi_smc_0/system_axi_smc_0/system_axi_smc_0_in_context.xdc] for cell 'system/system_i/axi_smc'
+Parsing XDC File [c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_SPI_0_0/system_SPI_0_0/system_SPI_0_0_in_context.xdc] for cell 'system/system_i/SPI_0'
+Finished Parsing XDC File [c:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.gen/sources_1/bd/system/ip/system_SPI_0_0/system_SPI_0_0/system_SPI_0_0_in_context.xdc] for cell 'system/system_i/SPI_0'
+Parsing XDC File [C:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.srcs/constrs_1/imports/GPIO_Example_Docs/blackboard.xdc]
+Finished Parsing XDC File [C:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.srcs/constrs_1/imports/GPIO_Example_Docs/blackboard.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.srcs/constrs_1/imports/GPIO_Example_Docs/blackboard.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/SPI_system_top_propImpl.xdc].
 Resolution: To avoid this warning, move constraints listed in [.Xil/SPI_system_top_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
-Parsing XDC File [C:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.srcs/constrs_1/imports/GPIO_Example_Docs/pb_pullup.xdc]
-Finished Parsing XDC File [C:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.srcs/constrs_1/imports/GPIO_Example_Docs/pb_pullup.xdc]
-Parsing XDC File [C:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.runs/synth_1/dont_touch.xdc]
-Finished Parsing XDC File [C:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.runs/synth_1/dont_touch.xdc]
+Parsing XDC File [C:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.srcs/constrs_1/imports/GPIO_Example_Docs/pb_pullup.xdc]
+Finished Parsing XDC File [C:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.srcs/constrs_1/imports/GPIO_Example_Docs/pb_pullup.xdc]
+Parsing XDC File [C:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.runs/synth_1/dont_touch.xdc]
+Finished Parsing XDC File [C:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.runs/synth_1/dont_touch.xdc]
 Completed Processing XDC Constraints
 
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1485.418 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1495.871 ; gain = 0.000
 INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
-Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.011 . Memory (MB): peak = 1485.418 ; gain = 0.000
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.010 . Memory (MB): peak = 1495.871 ; gain = 0.000
 INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
 INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
 ---------------------------------------------------------------------------------
-Finished Constraint Validation : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 1485.418 ; gain = 693.785
+Finished Constraint Validation : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 1495.871 ; gain = 703.734
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Loading Part and Timing Information
 ---------------------------------------------------------------------------------
 Loading part: xc7z007sclg400-1
 ---------------------------------------------------------------------------------
-Finished Loading Part and Timing Information : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 1485.418 ; gain = 693.785
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 1495.871 ; gain = 703.734
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying 'set_property' XDC Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 1485.418 ; gain = 693.785
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 1495.871 ; gain = 703.734
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 1485.418 ; gain = 693.785
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 1495.871 ; gain = 703.734
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start RTL Component Statistics 
@@ -323,25 +323,25 @@ WARNING: [Synth 8-3917] design SPI_system_top has port IMU_CS_AG driven by const
 WARNING: [Synth 8-3917] design SPI_system_top has port IMU_CS_M driven by constant 1
 WARNING: [Synth 8-3917] design SPI_system_top has port IMU_DEN_AG driven by constant 0
 ---------------------------------------------------------------------------------
-Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 1494.469 ; gain = 702.836
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 1495.871 ; gain = 703.734
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying XDC Timing Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:15 ; elapsed = 00:00:15 . Memory (MB): peak = 1657.430 ; gain = 865.797
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:15 ; elapsed = 00:00:16 . Memory (MB): peak = 1653.539 ; gain = 861.402
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Timing Optimization
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Timing Optimization : Time (s): cpu = 00:00:15 ; elapsed = 00:00:15 . Memory (MB): peak = 1657.918 ; gain = 866.285
+Finished Timing Optimization : Time (s): cpu = 00:00:15 ; elapsed = 00:00:16 . Memory (MB): peak = 1653.848 ; gain = 861.711
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Technology Mapping
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Technology Mapping : Time (s): cpu = 00:00:15 ; elapsed = 00:00:15 . Memory (MB): peak = 1667.895 ; gain = 876.262
+Finished Technology Mapping : Time (s): cpu = 00:00:15 ; elapsed = 00:00:16 . Memory (MB): peak = 1663.824 ; gain = 871.688
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start IO Insertion
@@ -358,39 +358,39 @@ Start Final Netlist Cleanup
 ---------------------------------------------------------------------------------
 Finished Final Netlist Cleanup
 ---------------------------------------------------------------------------------
-CRITICAL WARNING: [Synth 8-6030] Inout pin 'GPIO[23]' is read and/or written without using tristate logic. Proper direction of connection may be wrongly inferred. Please use specific direction to avoid any incorrect logic issue [C:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.srcs/sources_1/new/SPI_system_top.sv:23]
+CRITICAL WARNING: [Synth 8-6030] Inout pin 'GPIO[23]' is read and/or written without using tristate logic. Proper direction of connection may be wrongly inferred. Please use specific direction to avoid any incorrect logic issue [C:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.srcs/sources_1/new/SPI_system_top.sv:23]
 ---------------------------------------------------------------------------------
-Finished IO Insertion : Time (s): cpu = 00:00:18 ; elapsed = 00:00:18 . Memory (MB): peak = 1917.176 ; gain = 1125.543
+Finished IO Insertion : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 1912.434 ; gain = 1120.297
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Instances
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Instances : Time (s): cpu = 00:00:18 ; elapsed = 00:00:18 . Memory (MB): peak = 1917.176 ; gain = 1125.543
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 1912.434 ; gain = 1120.297
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Rebuilding User Hierarchy
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:18 ; elapsed = 00:00:18 . Memory (MB): peak = 1917.176 ; gain = 1125.543
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 1912.434 ; gain = 1120.297
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Ports
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Ports : Time (s): cpu = 00:00:18 ; elapsed = 00:00:18 . Memory (MB): peak = 1917.176 ; gain = 1125.543
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 1912.434 ; gain = 1120.297
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:18 ; elapsed = 00:00:18 . Memory (MB): peak = 1917.176 ; gain = 1125.543
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 1912.434 ; gain = 1120.297
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Nets
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Nets : Time (s): cpu = 00:00:18 ; elapsed = 00:00:18 . Memory (MB): peak = 1917.176 ; gain = 1125.543
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 1912.434 ; gain = 1120.297
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Writing Synthesis Report
@@ -427,18 +427,18 @@ Report Cell Usage:
 |14    |OBUF                        |    46|
 +------+----------------------------+------+
 ---------------------------------------------------------------------------------
-Finished Writing Synthesis Report : Time (s): cpu = 00:00:18 ; elapsed = 00:00:18 . Memory (MB): peak = 1917.176 ; gain = 1125.543
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 1912.434 ; gain = 1120.297
 ---------------------------------------------------------------------------------
 Synthesis finished with 0 errors, 1 critical warnings and 49 warnings.
-Synthesis Optimization Runtime : Time (s): cpu = 00:00:12 ; elapsed = 00:00:17 . Memory (MB): peak = 1917.176 ; gain = 1102.922
-Synthesis Optimization Complete : Time (s): cpu = 00:00:18 ; elapsed = 00:00:18 . Memory (MB): peak = 1917.176 ; gain = 1125.543
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:12 ; elapsed = 00:00:18 . Memory (MB): peak = 1912.434 ; gain = 1088.164
+Synthesis Optimization Complete : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 1912.434 ; gain = 1120.297
 INFO: [Project 1-571] Translating synthesized netlist
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.007 . Memory (MB): peak = 1926.289 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 1921.598 ; gain = 0.000
 INFO: [Netlist 29-17] Analyzing 16 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 INFO: [Project 1-570] Preparing netlist for logic optimization
 INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1929.926 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1925.250 ; gain = 0.000
 INFO: [Project 1-111] Unisim Transformation Summary:
   A total of 16 instances were transformed.
   IOBUF => IOBUF (IBUF, OBUFT): 16 instances
@@ -447,9 +447,9 @@ Synth Design complete | Checksum: 4acfc517
 INFO: [Common 17-83] Releasing license: Synthesis
 47 Infos, 168 Warnings, 1 Critical Warnings and 0 Errors encountered.
 synth_design completed successfully
-synth_design: Time (s): cpu = 00:00:20 ; elapsed = 00:00:24 . Memory (MB): peak = 1929.926 ; gain = 1347.965
+synth_design: Time (s): cpu = 00:00:21 ; elapsed = 00:00:25 . Memory (MB): peak = 1925.250 ; gain = 1344.203
 INFO: [runtcl-6] Synthesis results are not added to the cache due to CRITICAL_WARNING
-Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1929.926 ; gain = 0.000
-INFO: [Common 17-1381] The checkpoint 'C:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.runs/synth_1/SPI_system_top.dcp' has been generated.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1925.250 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.runs/synth_1/SPI_system_top.dcp' has been generated.
 INFO: [Vivado 12-24828] Executing command : report_utilization -file SPI_system_top_utilization_synth.rpt -pb SPI_system_top_utilization_synth.pb
-INFO: [Common 17-206] Exiting Vivado at Mon Nov  9 13:09:23 2026...
+INFO: [Common 17-206] Exiting Vivado at Fri Dec  4 17:39:06 2026...

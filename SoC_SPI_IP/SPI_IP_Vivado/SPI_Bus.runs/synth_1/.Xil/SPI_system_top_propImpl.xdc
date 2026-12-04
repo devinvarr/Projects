@@ -1,4 +1,4 @@
-set_property SRC_FILE_INFO {cfile:C:/Users/Devin/Desktop/School/SoC/Lab_6/Lab_6.srcs/constrs_1/imports/GPIO_Example_Docs/blackboard.xdc rfile:../../../Lab_6.srcs/constrs_1/imports/GPIO_Example_Docs/blackboard.xdc id:1} [current_design]
+set_property SRC_FILE_INFO {cfile:C:/Users/Devin/Desktop/Projects/SoC_SPI_IP/SPI_IP_Vivado/SPI_Bus.srcs/constrs_1/imports/GPIO_Example_Docs/blackboard.xdc rfile:../../../SPI_Bus.srcs/constrs_1/imports/GPIO_Example_Docs/blackboard.xdc id:1} [current_design]
 set_property src_info {type:XDC file:1 line:5 export:INPUT save:INPUT read:READ} [current_design]
 set_property PACKAGE_PIN H16 [get_ports CLK100];
 set_property src_info {type:XDC file:1 line:10 export:INPUT save:INPUT read:READ} [current_design]
